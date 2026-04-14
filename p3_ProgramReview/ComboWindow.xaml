@@ -1,0 +1,78 @@
+﻿<Window x:Name="FormCombo" x:Class="p3_ProgramReview.ComboWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="コンボボックス"
+        Height="450"
+        Width="800">
+
+    <Grid Margin="40">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="120"/>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- サイズ -->
+        <TextBlock Text="サイズ"
+                   Grid.Row="1"
+                   Grid.Column="0"
+                   VerticalAlignment="Top" Margin="0,58,0,0" Grid.RowSpan="2"/>
+
+        <ComboBox x:Name="comboBoxColor"
+                  Grid.Column="1"
+                  Width="120" Margin="0,59,30,31" Grid.RowSpan="2"/>
+
+        <Button x:Name="buttonGet"
+                Content="取得"
+                Grid.Row="0"
+                Grid.Column="2"
+                Width="80"
+                Margin="0,58,20,32" Grid.RowSpan="2" RenderTransformOrigin="0.862,0.535"/>
+
+        <Label x:Name="labelGet"
+               Content="取得情報"
+               Grid.Column="3"
+               BorderBrush="Gray"
+               BorderThickness="1"
+               HorizontalContentAlignment="Center"
+               VerticalContentAlignment="Center" Margin="0,59,0,34" Grid.RowSpan="2"/>
+
+        <!-- 色 -->
+        <TextBlock Text="色"
+                   Grid.Column="0"
+                   VerticalAlignment="Top" Grid.Row="1"/>
+
+        <ComboBox x:Name="comboBoxSize"
+                  Grid.Column="1"
+                  Width="120"
+                  Margin="0,0,30,0" RenderTransformOrigin="0.592,-1.565" Grid.Row="2" Height="30" VerticalAlignment="Top"/>
+
+        <Label x:Name="labelGetAuto"
+               Content="自動取得情報"
+               Grid.Column="3"
+               BorderBrush="Gray"
+               BorderThickness="1"
+               HorizontalContentAlignment="Center"
+               VerticalContentAlignment="Center" Margin="0,0,0,28" Grid.Row="2"/>
+
+        <!-- 戻る -->
+        <Button x:Name="buttonMenu"
+                Content="戻る"
+                Width="80"
+                Height="30"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Top"
+                RenderTransformOrigin="0.938,0.635" Grid.Column="4"/>
+
+    </Grid>
+</Window>
